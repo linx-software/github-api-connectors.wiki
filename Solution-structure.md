@@ -1,5 +1,3 @@
-# Solution structure
-
 The solution structure corresponds to that of the [GitHub API reference](https://docs.github.com/en/rest/reference) menu structure to aid findability between the two.
 
 Each menu item on the left of the API Documentation page has its own separate folder in the 'GitHub' project in the Linx Solution.
