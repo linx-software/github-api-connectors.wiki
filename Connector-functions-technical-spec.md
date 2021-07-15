@@ -40,7 +40,7 @@ Connectors related to [Repo Commits API](https://docs.github.com/en/rest/referen
 
 
 
-Summary: Returns a list of repositories associated with a GitHub organization.
+Summary: Returns the commit history for a repository for a given timeframe.
 
 | ListCommits | | |
 | --- | --- | --- | 
